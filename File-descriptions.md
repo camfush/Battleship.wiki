@@ -33,7 +33,7 @@ during the deployment phase.
 
 # MenuController.vb
 
-The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
+- The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
 
 # UtilityFunctions.vb
 
