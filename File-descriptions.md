@@ -51,3 +51,28 @@ drawing and interacting with the Mouse.
 
 ###  AIPlayer.vb
 - This handles the interaction and behaviour for the standard AI. It randomly shoots at tiles with no real method. 
+
+### AttackResult.vb
+- This gives the result after a shot has been made, including a text description, returning the ship if involved, and the column/width of the attack. 
+
+### BattleShipsGame.vb
+- This controls a big part of the game. It adds both players to the game session and ensures all ships are deployed before starting. It also controls the shooting by players and the switching of turns. 
+
+### Direction.vb
+- This controls which direction the ships can be oriented; either LeftRight or UpDown. 
+
+### ISeaGrid.vb
+- This controls the visual interface of the grid, allowing players to both see and attack their opponent grid. 
+
+### Player.vb
+- This manages the player object. It has it's own grid as well as an enemy grid. A player object can also attack it's opponent. 
+
+### ResultOfAttack.vb
+- This handles the results of an attack using enumeration. The results can be Hit, Miss, Destroyed, ShotAlready, and GameOver.  
+
+### SeaGrid.vb
+- This is responsible for creating the grid that the game uses for it's gameplay. It is used in conjunction with other objects to place ships and mark attacks etc. 
+
+###SeaGridAdapter.vb
+- This changes the above SeaGrid from a sea tile to a ship tile, or vice versa depending on the state of the gameplay and user controls. 
+
