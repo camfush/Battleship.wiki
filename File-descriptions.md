@@ -39,3 +39,15 @@ during the deployment phase.
 
 - This includes a number of utility methods for
 drawing and interacting with the Mouse.
+
+***
+## Within the "Model" folder
+
+###  AIHardPlayer.vb
+- This handles the interaction and behaviour for the AI in hard mode. It will have small advantages that make it more difficult to play against. 
+
+###  AIMediumPlayer.vb
+- This handles the interaction and behaviour for the AI in medium mode. It will try and destroy a ship if it has found one of it's tiles. 
+
+###  AIPlayer.vb
+- This handles the interaction and behaviour for the standard AI. It randomly shoots at tiles with no real method. 
