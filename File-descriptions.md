@@ -73,6 +73,17 @@ drawing and interacting with the Mouse.
 ### SeaGrid.vb
 - This is responsible for creating the grid that the game uses for it's gameplay. It is used in conjunction with other objects to place ships and mark attacks etc. 
 
-###SeaGridAdapter.vb
+### SeaGridAdapter.vb
 - This changes the above SeaGrid from a sea tile to a ship tile, or vice versa depending on the state of the gameplay and user controls. 
 
+### Ship.vb
+- This contains all the information about the ship object (itself). E.g. It's name, size, hits taken and location. If a ship is hit/deployed/destroyed the ship object will know/alter it's state to match. 
+
+### ShipName.vb
+- Contains all possible names for the ships within the game, as an enumeration. 
+
+### Tile.vb
+- This is the object that makes up the SeaGrid. It knows its location on the grid, whether or not it is a ship as well as if it has been shot. 
+
+### TileView.vb
+- The different states that a tile can be in, which determines it's view. It can be Sea, Miss, Ship or Hit. 
