@@ -1,0 +1,14 @@
+Known Bugs:
+- Not drawing text in deployment controller (ln 117-123)
+- Not drawing rectangles for battleships in deployment controller (ln 133-139)
+- Not drawing play button in deployment controller (ln 146-147)
+- Human handler not added (GameController ln 84)
+- Human handler not removed (GameController ln 96)
+- Not drawing settings text (MenuController ln 140)
+- AI Difficulty selection doesn't change anything
+- Ships are incorrectly placed when clicking on the screen
+- High scores don't get added to the leaderboard
+- Victory/Defeat screen doesn't always show at game end
+- There is code which adds players which hasn't been implemented
+- At game end, ships incorrectly render too far to the right
+- High score screen will only accept names 2 letters long
