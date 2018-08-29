@@ -12,3 +12,7 @@ Known Bugs:
 - There is code which adds players which hasn't been implemented
 - At game end, ships incorrectly render too far to the right
 - High score screen will only accept names 2 letters long
+- There's no visual difference when you select a difficulty, therefore the player has no way of identifying what setting they're on
+- When selecting a ship, the error messages down the bottom continue to show even if you've fixed the issue
+- Sometimes clicking the "play" button will not start the game and will remove some of the player's ship placements
+
