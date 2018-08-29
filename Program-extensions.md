@@ -1,1 +1,3 @@
-Extensions
+- Add the ability to share your highscore on social media
+- Add the ability to choose the colour of your ships
+- Change the size of your seaboard which inturn would increase the difficult of the game
