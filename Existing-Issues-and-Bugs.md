@@ -8,7 +8,7 @@ Known Bugs:
 - AI Difficulty selection doesn't change anything
 - Ships are incorrectly placed when clicking on the screen   **\*Fixed\***
 - Direction buttons (vertical/horizontal) don't work when CLICKED (works with arrow keys)   **\*Fixed\***
-- High scores don't get added to the leaderboard
+- High scores don't get added to the leaderboard **\*Fixed\***
 - Victory/Defeat screen doesn't always show at game end
 - There is code which adds players which hasn't been implemented
 - At game end, ships incorrectly render too far to the right
