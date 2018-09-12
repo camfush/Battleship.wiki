@@ -7,7 +7,7 @@ Known Bugs:
 - Not drawing settings text (MenuController ln 140)
 - AI Difficulty selection doesn't change anything
 - Ships are incorrectly placed when clicking on the screen *Fixed*
-- Direction buttons (vertical/horizontal) don't work when deploying ships
+- Direction buttons (vertical/horizontal) don't work when CLICKED (works with arrow keys)
 - High scores don't get added to the leaderboard
 - Victory/Defeat screen doesn't always show at game end
 - There is code which adds players which hasn't been implemented
